@@ -1,0 +1,15 @@
+{
+  "name": "student-gpa-calculator",
+  "version": "1.0.0",
+  "description": "Calculate GPA based on subject grades with dynamic subject management",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "rm -rf node_modules && npm install && node server.js"
+  },
+  "author": "iamneo",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.17.1",
+    "puppeteer": "^19.4.0"
+  }
+}

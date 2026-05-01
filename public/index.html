@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student GPA Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student GPA Calculator</h1>
+        <form id="subject-form">
+            <input type="text" id="subject-name" placeholder="Subject Name" required>
+            <select id="subject-category" required>
+                <option value="">Select Category</option>
+                <option value="theory">Theory</option>
+                <option value="lab">Lab</option>
+                <option value="embedded">Embedded</option>
+            </select>
+            <input type="text" id="subject-grade" placeholder="Grade (O/A/B/C/D/F)" required>
+            <button type="submit">Add Subject</button>
+        </form>
+        <div id="form-message" class="form-message"></div>
+        <ul id="subjects-list"></ul>
+        <button id="calculate-gpa" type="button">Calculate GPA</button>
+        <div id="gpa-result"></div>
+        <h2>Grade Standards</h2>
+        <table id="grade-standards">
+            <tr><th>Grade</th><th>Points</th></tr>
+            <tr><td>O</td><td>10</td></tr>
+            <tr><td>A</td><td>9</td></tr>
+            <tr><td>B</td><td>8</td></tr>
+            <tr><td>C</td><td>7</td></tr>
+            <tr><td>D</td><td>6</td></tr>
+            <tr><td>F</td><td>0</td></tr>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
